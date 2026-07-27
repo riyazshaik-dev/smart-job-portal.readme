@@ -21,7 +21,7 @@ A full-stack job portal web application built using Python and Flask.
 - SQLite / MySQL
 
 ## Live Demo
-https://your-render-link.onrender.com
+https://smart-job-portal-kg5p.onrender.com/
 
 ## GitHub Repository
 https://github.com/riyazshaik-dev/Smart-Job-Portal
